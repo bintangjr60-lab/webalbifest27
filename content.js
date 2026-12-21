@@ -310,7 +310,7 @@ const websiteData = {
     ],
     buttonLabel: "Daftar Sekarang",
     buttonLink: "https://bintangjr60-lab.github.io/pendaftaran/",
-    deadlineNote:
+    deadlineNote: ""
   },
 
   // ================================

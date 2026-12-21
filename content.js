@@ -25,7 +25,7 @@ const websiteData = {
   site: {
     title: "Albidayah Festival 2027 — Se-Jawa Barat",
     description:
-      "Albidayah Festival (Albifest) 2027 — ajang kompetisi Islami se-Jawa Barat oleh Pondok Pesantren Terpadu Albidayah. Tema: Berkarya, Berprestasi, Menginspirasi. 15–17 Januari 2027.",
+      "Albidayah Festival (Albifest) 2027 — ajang kompetisi Islami se-Jawa Barat oleh Pondok Pesantren Terpadu Albidayah. Tema: Berkarya, Berprestasi, Menginspirasi. 08–10 Januari 2027.",
     // Ganti dengan URL asli website Anda setelah online (untuk Open Graph)
     url: "[ISI URL WEBSITE]",
     ogImage: "images/hero.png",
@@ -67,9 +67,9 @@ const websiteData = {
     description:
       "Ajang kompetisi Islami untuk menjalin silaturahmi dan ukhuwah antar lembaga pendidikan, meningkatkan prestasi, serta mewujudkan semangat berkarya bagi pelajar dan santri se-Jawa Barat.",
     dateLabel: "Waktu Pelaksanaan",
-    dateShort: "15–17 Januari 2027",
+    dateShort: "08–10 Januari 2027",
     // Tanggal event untuk hitung mundur (format: "YYYY-MM-DDTHH:mm:ss")
-    eventDateISO: "2027-01-15T07:00:00",
+    eventDateISO: "2027-01-08T07:00:00",
     primaryButtonLabel: "Daftar Sekarang",
     primaryButtonLink: "[ISI LINK PENDAFTARAN]",
     secondaryButtonLabel: "Lihat Cabang Lomba",
@@ -109,7 +109,7 @@ const websiteData = {
             "Tingkat SMP/MTs: Akhlak Mulia di Tengah Kemajuan Teknologi",
             "Tingkat SMP/MTs: Pemuda Berprestasi, Indonesia Menginspirasi",
           ],
-          jadwal: "Tingkat MI/SD/Sederajat: Jumat, 15 Januari 2027<br>Tingkat MTs/SMP/Sederajat: Sabtu, 16 Januari 2027",
+          jadwal: "Tingkat MI/SD/Sederajat: Jumat, 08 Januari 2027<br>Tingkat MTs/SMP/Sederajat: Sabtu, 09 Januari 2027",
           biaya: "Rp.100.000,00",
           benefit: ["Snack", "Sertifikat"],
         },
@@ -126,7 +126,7 @@ const websiteData = {
           peserta: "Pelajar tingkat SMP/MTs sederajat dan SMA/MA sederajat se-Jawa Barat.",
           durasi: "6 Jam untuk menyelesaikan karya kaligrafi di lokasi lomba.",
           tempat: "Ruangan kelas Madrasah Aliyah Al-Bidayah.",
-          jadwal: "Minggu, 17 Januari 2027",
+          jadwal: "Minggu, 10 Januari 2027",
           biaya: "Rp.100.000,00",
           benefit: ["Snack", "Sertifikat"],
         },
@@ -142,7 +142,7 @@ const websiteData = {
         detail: {
           peserta: "Seluruh siswa RA/TK se-Jawa Barat.",
           tempat: "Ruangan Aula Roudhoh.",
-          jadwal: "Sabtu, 16 Januari 2027",
+          jadwal: "Sabtu, 09 Januari 2027",
           biaya: "Rp.25.000,00",
           benefit: ["Snack", "Sertifikat"],
         },
@@ -159,7 +159,7 @@ const websiteData = {
           peserta: "Tim beranggotakan 3 orang, tingkat SMP/MTs sederajat.",
           sistem:
             "Babak penyisihan bersifat online menggunakan perangkat yang disediakan panitia. Babak semifinal dan final dilaksanakan di panggung utama.",
-          jadwal: "Sabtu, 16 Januari 2027",
+          jadwal: "Sabtu, 09 Januari 2027",
           biaya: "Rp.125.000,00",
           benefit: ["Snack", "Sertifikat"],
         },
@@ -179,7 +179,7 @@ const websiteData = {
             "Peserta membawa alat musik sendiri.",
             "Lagu yang dibawakan digunakan sebagai dasar acuan kriteria penilaian.",
           ],
-          jadwal: "Minggu, 17 Januari 2027",
+          jadwal: "Minggu, 10 Januari 2027",
           biaya: "Rp.200.000,00",
           benefit: ["Snack", "Sertifikat"],
         },
@@ -217,7 +217,7 @@ const websiteData = {
     subtitle: "Tiga hari penuh karya, prestasi, dan silaturahmi.",
     days: [
       {
-        date: "15 Januari 2027",
+        date: "08 Januari 2027",
         dayName: "Jumat",
         items: [
           {
@@ -234,7 +234,7 @@ const websiteData = {
         ],
       },
       {
-        date: "16 Januari 2027",
+        date: "09 Januari 2027",
         dayName: "Sabtu",
         items: [
           {
@@ -256,7 +256,7 @@ const websiteData = {
         ],
       },
       {
-        date: "17 Januari 2027",
+        date: "10 Januari 2027",
         dayName: "Minggu",
         items: [
           {
